@@ -1,0 +1,6 @@
+{
+  "name": "Warga Teladan: Dinoyo RT 1 / RW 5",
+  "description": "Game simulator kehidupan RT/RW 3D mobile portrait di Dinoyo RT 1 / RW 5 Malang dengan 5 role warga, handphone WA mendadak, peta OpenStreetMap, kerja bakti, ronda malam, dan 4 tetangga julid.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
